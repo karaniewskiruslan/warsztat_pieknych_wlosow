@@ -19,7 +19,7 @@
   "dependencies": {
     "@tanstack/react-query": "5.66.0",
     "@testing-library/jest-dom": "6.6.3",
-    "axios": "1.15.0",
+    "axios": "^1.20.0",
     "classnames": "2.5.1",
     "dayjs": "1.11.19",
     "framer-motion": "12.38.0",
@@ -32,9 +32,9 @@
     "react-calendar": "6.0.0",
     "react-dom": "19.2.5",
     "react-router": "7.14.0",
-    "react-router-dom": "7.14.0",
+    "react-router-dom": "^7.18.4",
     "reatc": "0.0.1-security",
-    "uuid": "11.1.0"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@babel/preset-env": "7.27.2",
@@ -58,7 +58,7 @@
     "tailwindcss": "4.2.2",
     "typescript": "5.7.2",
     "typescript-eslint": "8.22.0",
-    "vite": "6.4.2",
-    "vitest": "3.2.4"
+    "vite": "^6.4.3",
+    "vitest": "^3.2.7"
   }
 }
